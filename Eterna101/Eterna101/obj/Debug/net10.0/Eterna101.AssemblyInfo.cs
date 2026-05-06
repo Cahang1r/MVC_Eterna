@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Eterna101")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b9ea1b2363fff7fa1c490149263f66b367339fa7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e1e2628550af0c53d326717c0a9cd27928cbaded")]
 [assembly: System.Reflection.AssemblyProductAttribute("Eterna101")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Eterna101")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

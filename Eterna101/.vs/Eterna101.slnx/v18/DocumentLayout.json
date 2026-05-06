@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7F9507E7-E22A-A87D-0C23-60E47D7E44E4}|Eterna101\\Eterna101.csproj|c:\\users\\unisoft\\onedrive\\\u0130\u015F masas\u0131\\mvc_eterna\\eterna101\\eterna101\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F9507E7-E22A-A87D-0C23-60E47D7E44E4}|Eterna101\\Eterna101.csproj|solutionrelative:eterna101\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7F9507E7-E22A-A87D-0C23-60E47D7E44E4}|Eterna101\\Eterna101.csproj|c:\\users\\unisoft\\onedrive\\\u0130\u015F masas\u0131\\mvc_eterna\\eterna101\\eterna101\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{7F9507E7-E22A-A87D-0C23-60E47D7E44E4}|Eterna101\\Eterna101.csproj|solutionrelative:eterna101\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -67,10 +71,6 @@
       "RelativeMoniker": "D:0:0:{7F9507E7-E22A-A87D-0C23-60E47D7E44E4}|Eterna101\\Eterna101.csproj|solutionrelative:eterna101\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7F9507E7-E22A-A87D-0C23-60E47D7E44E4}|Eterna101\\Eterna101.csproj|c:\\users\\unisoft\\onedrive\\\u0130\u015F masas\u0131\\mvc_eterna\\eterna101\\eterna101\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7F9507E7-E22A-A87D-0C23-60E47D7E44E4}|Eterna101\\Eterna101.csproj|solutionrelative:eterna101\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7F9507E7-E22A-A87D-0C23-60E47D7E44E4}|Eterna101\\Eterna101.csproj|c:\\users\\unisoft\\onedrive\\\u0130\u015F masas\u0131\\mvc_eterna\\eterna101\\eterna101\\migrations\\20260504082457_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7F9507E7-E22A-A87D-0C23-60E47D7E44E4}|Eterna101\\Eterna101.csproj|solutionrelative:eterna101\\migrations\\20260504082457_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -106,8 +106,94 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 6,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Eterna101\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Eterna101\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T07:40:14.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Eterna101\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Eterna101\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T07:41:38.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\appsettings.json",
+              "RelativeDocumentMoniker": "Eterna101\\appsettings.json",
+              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\appsettings.json",
+              "RelativeToolTip": "Eterna101\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-04T07:42:37.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Program.cs",
+              "RelativeDocumentMoniker": "Eterna101\\Program.cs",
+              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Program.cs",
+              "RelativeToolTip": "Eterna101\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAB8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T07:35:12.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SocialMediaLink.cs",
+              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Models\\SocialMediaLink.cs",
+              "RelativeDocumentMoniker": "Eterna101\\Models\\SocialMediaLink.cs",
+              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Models\\SocialMediaLink.cs",
+              "RelativeToolTip": "Eterna101\\Models\\SocialMediaLink.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T19:49:05.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Eterna101\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\appsettings.Development.json",
+              "RelativeToolTip": "Eterna101\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-04T07:55:26.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Eterna101\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "Eterna101\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:23:15.106Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 23,
@@ -122,81 +208,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "Eterna101\\Views\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\_ViewStart.cshtml",
-              "RelativeToolTip": "Eterna101\\Views\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-04T07:40:14.629Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Eterna101\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Eterna101\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-04T07:41:38.089Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\appsettings.json",
-              "RelativeDocumentMoniker": "Eterna101\\appsettings.json",
-              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\appsettings.json",
-              "RelativeToolTip": "Eterna101\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-04T07:42:37.188Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Program.cs",
-              "RelativeDocumentMoniker": "Eterna101\\Program.cs",
-              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Program.cs",
-              "RelativeToolTip": "Eterna101\\Program.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAAAB8AAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T07:35:12.013Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "SocialMediaLink.cs",
-              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Models\\SocialMediaLink.cs",
-              "RelativeDocumentMoniker": "Eterna101\\Models\\SocialMediaLink.cs",
-              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Models\\SocialMediaLink.cs",
-              "RelativeToolTip": "Eterna101\\Models\\SocialMediaLink.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T19:49:05.73Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "Eterna101\\appsettings.Development.json",
-              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\appsettings.Development.json",
-              "RelativeToolTip": "Eterna101\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-04T07:55:26.728Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Eterna101\\Views\\_ViewImports.cshtml",
@@ -208,7 +220,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\Team\\Index.cshtml",
               "RelativeDocumentMoniker": "Eterna101\\Views\\Team\\Index.cshtml",
@@ -220,7 +232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "TeamMember.cs",
               "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Models\\TeamMember.cs",
               "RelativeDocumentMoniker": "Eterna101\\Models\\TeamMember.cs",
@@ -232,7 +244,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "20260505200502_AddSocialMediaLinks.cs",
               "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Migrations\\20260505200502_AddSocialMediaLinks.cs",
               "RelativeDocumentMoniker": "Eterna101\\Migrations\\20260505200502_AddSocialMediaLinks.cs",
@@ -244,7 +256,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "TeamController.cs",
               "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Controllers\\TeamController.cs",
               "RelativeDocumentMoniker": "Eterna101\\Controllers\\TeamController.cs",
@@ -256,7 +268,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Eterna101\\Data\\AppDbContext.cs",
@@ -268,7 +280,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Eterna101\\Views\\Home\\Index.cshtml",
@@ -280,7 +292,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "20260505072758_CreatedTeamMember.cs",
               "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Migrations\\20260505072758_CreatedTeamMember.cs",
               "RelativeDocumentMoniker": "Eterna101\\Migrations\\20260505072758_CreatedTeamMember.cs",
@@ -293,18 +305,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 16,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Models\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "Eterna101\\Models\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Models\\BaseEntity.cs",
-              "RelativeToolTip": "Eterna101\\Models\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T07:23:15.106Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
               "Title": "Service.cs",
               "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Models\\Service.cs",
               "RelativeDocumentMoniker": "Eterna101\\Models\\Service.cs",
@@ -316,7 +316,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\UNISOFT\\OneDrive\\\u0130\u015F masas\u0131\\MVC_Eterna\\Eterna101\\Eterna101\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Eterna101\\Controllers\\HomeController.cs",
